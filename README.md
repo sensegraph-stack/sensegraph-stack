@@ -9,7 +9,7 @@
 *From AI that sounds right to AI that understands.*
 *Give your AI the context your people already carry.*
 
-[![Open AGI Stack Semantic Intelligence](../assets/semantic-intelligence.png)](https://www.openagistack.com/articles/open-agi-stack-semantic-article/)
+[![Open AGI Stack Semantic Intelligence](/assets/semantic-intelligence.png)](https://www.openagistack.com/articles/open-agi-stack-semantic-article/)
 
 ---
 
@@ -19,7 +19,7 @@ Natural human language is messy, casual, and ambiguous. **SenseGraph** translate
 
 Start with ready-made **ontology starter packs** such as **Enterprise Core** and Industry related packs like **Healthcare Core**, written in **Turtle** or **RDF/XML**. Then shape them into a semantic intelligence that is fully grounded in your organization's approved vocabulary.
 
-[![SenseGraph 6-Stage Pipeline](../assets/semantic-intelligence-sensegraph.png)](https://www.openagistack.com/images/products/semantic-intelligence-sensegraph.png)
+[![SenseGraph 6-Stage Pipeline](/assets/semantic-intelligence-sensegraph.png)](https://www.openagistack.com/images/products/semantic-intelligence-sensegraph.png)
 
 ---
 
@@ -108,7 +108,7 @@ Every fact retrieved carries its provenance receipt, timestamp, and active ontol
 
 ---
 
-[![SenseGraph 6-Stage Pipeline](../assets/openagi-semantics-sensegraph.png)](https://go.openagistack.com)
+[![SenseGraph 6-Stage Pipeline](/assets/openagi-semantics-sensegraph.png)](https://go.openagistack.com)
 
 ---
 
@@ -129,7 +129,7 @@ Every fact retrieved carries its provenance receipt, timestamp, and active ontol
 
 Product page: [openagistack.com](https://go.openagistack.com)
 
-[![SenseGraph 6-Stage Pipeline](../assets/openagi-stack-business-context.png)](https://go.openagistack.com)
+[![SenseGraph 6-Stage Pipeline](/assets/openagi-stack-business-context.png)](https://go.openagistack.com)
 
 ---
 
